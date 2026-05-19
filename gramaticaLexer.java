@@ -1,4 +1,4 @@
-// $ANTLR 3.5.2 gramatica.g 2026-05-19 00:19:33
+// $ANTLR 3.5.2 gramatica.g 2026-05-19 09:41:36
 
 import org.antlr.runtime.*;
 import java.util.Stack;

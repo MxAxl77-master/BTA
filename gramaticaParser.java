@@ -1,4 +1,4 @@
-// $ANTLR 3.5.2 gramatica.g 2026-05-19 00:19:33
+// $ANTLR 3.5.2 gramatica.g 2026-05-19 09:41:35
 
     import java.util.HashMap; 
     import java.util.ArrayList;
@@ -530,7 +530,7 @@ public class gramaticaParser extends Parser {
 			state._fsp--;
 
 			id1=(Token)match(input,ID,FOLLOW_ID_in_decl_args181); 
-			declararVar((id1!=null?id1.getText():null));
+			BTA_Table.put((id1!=null?id1.getText():null), 2);
 			// gramatica.g:46:17: ( COMMA tipo id2= ID )*
 			loop9:
 			while (true) {
@@ -550,7 +550,7 @@ public class gramaticaParser extends Parser {
 					state._fsp--;
 
 					id2=(Token)match(input,ID,FOLLOW_ID_in_decl_args209); 
-					declararVar((id2!=null?id2.getText():null));
+					BTA_Table.put((id2!=null?id2.getText():null), 2);
 					}
 					break;
 

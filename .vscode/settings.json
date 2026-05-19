@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\aldop\\Downloads\\antlr-3.5.2-complete.jar"
+    ]
+}

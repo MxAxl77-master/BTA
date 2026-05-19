@@ -42,8 +42,8 @@ attribute:  modif_acceso? tipo id1=ID {declararVar($id1.text);}
 method   :  modif_acceso? tipo ID {BTA_Table.clear(); logResultados.clear();} 
               '(' decl_args?  ')' '{' sentence* '}' { imprimirResumen(); }  ;
 
-decl_args     : tipo id1=ID {declararVar($id1.text);} 
-                (COMMA tipo id2=ID {declararVar($id2.text);})* ;
+decl_args     : tipo id1=ID {BTA_Table.put($id1.text, 2);} 
+                (COMMA tipo id2=ID {BTA_Table.put($id2.text, 2);})* ;
 
 declVar_local : tipo id1=ID {declararVar($id1.text);}
                   ( COMMA id2=ID {declararVar($id2.text);} 
